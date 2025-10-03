@@ -18,6 +18,8 @@ A tecnologia utilizada para o mapeamento é o Terralib versão 4.2.2, desenvolvi
 
 [Montagem do ambiente](https://softwarepublico.gov.br/gitlab/gsan/geosan/wikis/MontagemDoAmbiente)
 
+[Montagem do ambiente-GitHub](https://github.com/nexusbr/GeoSan/wiki/MontagemDoAmbiente)
+
 [Personalização do GeoSan](https://softwarepublico.gov.br/gitlab/gsan/geosan/wikis/PersonalizacaoDoGeoSan)
 
 [Configuração do eclipse](https://softwarepublico.gov.br/gitlab/gsan/geosan/wikis/ConfiguracaoEclipse)
